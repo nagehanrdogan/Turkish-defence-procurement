@@ -9,16 +9,6 @@ focusing on three dimensions: procurement method, institutional channel, and sup
 - Coded by the author from the original publication
 - 89 procurement programmes across four periods
 
-## Structure
-turkish-defense-procurement/
-├── data/
-│   └── turkish_procurement_1982_2022.csv
-├── notebooks/
-│   └── analysis.ipynb
-├── outputs/
-│   └── (figures)
-└── README.md
-
 ## Key Findings
 - Local development became dominant after 2004
 - Civilian channel (SSM/SSB) replaced military channel (MND) after 2004
