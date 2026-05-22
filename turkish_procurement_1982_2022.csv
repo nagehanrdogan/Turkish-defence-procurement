@@ -1,0 +1,90 @@
+programme,year,contracting_authority,procurement_type,foreign_contractor
+Rüzgar,1982,MND,Licensed production,Lürssen/Almanya
+Yavuz,1983,MND,Licensed production,Blohm & Voss/Almanya
+F-16 Peace Onyx I,1984,MND,Licensed production,General Dynamics/ABD
+FIM-92 Stinger,1988,MND,Licensed production,ABD
+ZMA,1989,SSM,Licensed production,FMC/ABD
+SPEWS-I,1989,SSM,Licensed production,Loral/ABD
+HF SSB Radio,1990,SSM,Licensed production,GEC-Marconi/İngiltere
+M270 MLRS,1990,SSM,Off the shelf,Lockheed Martin/ABD
+TMRC,1990,SSM,Licensed production,Thomson-CSF/Fransa
+Barbaros,1990,MND,Licensed production,Blohm & Voss/Almanya
+Preveze,1990,MND,Licensed production,HDW/Almanya
+AH-1W Super Cobra,1990,SSM,Off the shelf,Bell/ABD
+CN235M,1991,SSM,Licensed production,CASA/İspanya
+SF-260D,1991,SSM,Licensed production,Aermacchi/İtalya
+Yıldız,1991,MND,Licensed production,Lürssen/Almanya
+Adatepe,1992,MND,Off the shelf,US Navy/ABD
+S-70A Black Hawk,1992,SSM,Off the shelf,Sikorsky/ABD
+F-16 Peace Onyx II,1992,MND,Licensed production,Lockheed Martin/ABD
+AS532 Cougar,1993,SSM,Licensed production,Aerospatiale/Fransa
+Mi-17,1993,MND,Off the shelf,Rosoboronexport/Rusya
+Kılıç,1994,MND,Licensed production,Lürssen/Almanya
+KC-135R,1994,MND,Off the shelf,Boeing/ABD
+F-4E Phantom 2020,1995,MND,Off the shelf,IAI/İsrail
+T-300 Kasırga,1997,MND,Licensed production,CPMIEC/Çin
+S-70B Seahawk,1997,SSM,Off the shelf,Sikorsky/ABD
+LANTIRN,1997,MND,Off the shelf,Lockheed Martin/ABD
+Popeye I,1997,MND,Off the shelf,Rafael/İsrail
+Bell 412EP,1998,SSM,Off the shelf,Agusta/İtalya
+F-5-2000,1998,SSM,Off the shelf,Elbit/İsrail
+Gür,1998,MND,Licensed production,HDW/Almanya
+Eryx,1998,MND,Licensed production,Aerospatiale/Fransa
+HK33,1998,SSM,Licensed production,Heckler & Koch/Almanya
+Gabya,1998,MND,Off the shelf,US Navy/ABD
+SeaHake,1999,MND,Off the shelf,STN Atlas/Almanya
+Rapier,1999,MND,Licensed production,Matra BAe/İngiltere
+SPEWS-II,1999,SSM,Licensed production,Loral/ABD
+Harpy,1999,MND,Off the shelf,IAI/İsrail
+Aydin,1999,SSM,Licensed production,Abeking/Almanya
+LOROP,1999,MND,Off the shelf,Elbit/İsrail
+A400M,1999,SSM,Licensed production,Airbus/Çok uluslu
+MIM-23 HAWK,2000,MND,Off the shelf,Raytheon/ABD
+T-155 Fırtına,2001,MND,Licensed production,Samsung/Güney Kore
+Burak,2001,MND,Off the shelf,Fransız Donanması/Fransa
+B-737 AEW,2002,SSM,Off the shelf,Boeing/ABD
+M60T,2002,SSM,Off the shelf,IMI/İsrail
+Anka,2004,SSM,Local development,Yok/Yok
+Ada MilGem,2004,SSM,Local development,Boeing/ABD
+RF-4E Phantom,2004,SSM,Local development,Yok/Yok
+F-16 Peace Onyx III,2005,SSM,Licensed production,Lockheed Martin/ABD
+C-130B Hercules,2006,SSM,Local development,Yok/Yok
+F-4E Şimşek,2006,SSM,Local development,Yok/Yok
+Hürkuş,2006,SSM,Local development,Pratt & Whitney/Kanada
+AGM-84K SLAM-ER,2006,MND,Off the shelf,Boeing/ABD
+T129 ATAK,2007,SSM,Licensed production,AgustaWestland/İtalya
+F-16 Peace Onyx IV,2007,SSM,Licensed production,Lockheed Martin/ABD
+T-38M Talon,2007,SSM,Local development,Yok/Yok
+KT-1T,2007,SSM,Licensed production,Korea Aerospace/Güney Kore
+Altay,2008,SSM,Local development,Hyundai Rotem/Güney Kore
+Boran,2009,SSM,Local development,Yok/Yok
+Reis Type-214TN,2009,SSM,Licensed production,HDW/Almanya
+Atmaca,2009,SSM,Local development,Microturbo/Fransa
+Akya,2009,SSM,Local development,Yok/Yok
+MPT-76,2009,SSM,Local development,Yok/Yok
+CH-47F Chinook,2010,SSM,Off the shelf,Boeing/ABD
+Korkut,2010,SSM,Local development,Yok/Yok
+Bayraktar TB2,2011,SSM,Local development,Hensoldt/Güney Afrika
+HISAR-A/O,2011,SSM,Local development,Yok/Yok
+Bayraktar LST,2011,SSM,Local development,Yok/Yok
+Alemdar,2011,SSM,Local development,Yok/Yok
+Derya,2012,SSM,Local development,Yok/Yok
+T625 Gökbey,2013,SSM,Local development,LHTEC/ABD
+SOM,2013,MND,Local development,Microturbo/Fransa
+T-70 Black Hawk,2014,SSM,Licensed production,Sikorsky/ABD
+Kargı,2015,SSM,Local development,Yok/Yok
+Anadolu,2015,SSM,Licensed production,Navantia/İspanya
+ASELPOD,2016,SSB,Local development,Yok/Yok
+Kaan TF-X,2016,SSB,Local development,BAE Systems/İngiltere
+STA,2016,SSB,Local development,Yok/Yok
+Ufuk MilGem,2016,SSB,Local development,MTU/Almanya
+Aksungur,2017,SSB,Local development,Yok/Yok
+Bayraktar Akıncı,2017,SSB,Local development,Hensoldt/Güney Afrika
+S-400,2017,SSB,Off the shelf,Rosoboronexport/Rusya
+Altay seri üretim,2018,SSB,Local development,Yok/Yok
+Barbaros modernizasyon,2018,SSB,Local development,Yok/Yok
+Hürjet,2018,SSB,Local development,BAE Systems/İngiltere
+SİPER,2018,SSB,Local development,Yok/Yok
+İstif MilGem,2019,SSB,Local development,MTU/Almanya
+AW119T Koala,2021,SSB,Off the shelf,Leonardo/İtalya
+Anka-3,2022,SSB,Local development,Motor Sich/Ukrayna
